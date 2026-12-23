@@ -56,14 +56,7 @@ database name. `JWT_SECRET` should be a long random string:
 the demo passwords, so no credentials live in the JSON. Skip it for an empty centre — the
 first run of the API creates indexes automatically.
 
-## Demo accounts
 
-| Role | Email | Password | Sign in at |
-| --- | --- | --- | --- |
-| Admin (super) | `admin@tuitioncenter.com` | `Admin@123` | `/admin/login` |
-| Teacher | `teacher@tuitioncenter.com` | `Teacher@123` | `/admin/login` |
-| Staff | `staff@tuitioncenter.com` | `Staff@123` | `/admin/login` |
-| Student | `student@tuitioncenter.com` | `Student@123` | `/login` |
 
 The dataset also carries 20 students, 3 teachers, 4 courses, 3 batches, 600 attendance
 rows, 60 fee records with 44 payments and 2 exams.
